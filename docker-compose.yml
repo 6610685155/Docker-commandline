@@ -1,0 +1,10 @@
+services:
+  openfood-cli:
+    build: .
+    container_name: openfood
+    tty: true
+    stdin_open: true
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./:/app
